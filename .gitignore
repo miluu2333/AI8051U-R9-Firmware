@@ -1,0 +1,8 @@
+/STCAI8051U_Library/
+out_file/
+*.log
+*.uvopt*
+*.uvgui*
+*.hex
+*.lst
+*.obj
