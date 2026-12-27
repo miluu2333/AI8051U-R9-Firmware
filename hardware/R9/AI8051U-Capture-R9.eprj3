@@ -1,0 +1,114 @@
+{
+  "name": "AI8051U-Capture-R9",
+  "owner_uuid": "00000000000000000000000000000000",
+  "creator_uuid": "00000000000000000000000000000000",
+  "modifier_uuid": "00000000000000000000000000000000",
+  "created_at": "2026-12-20 00:17:18",
+  "updated_at": "2026-12-20 00:17:18",
+  "content": "Type-C only / TFT camera / R9",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "1acc3e34919c76ac",
+  "branch_uuid": "",
+  "pcb_count": 1,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "ff7ea72d9b41ac24": {
+        "uuid": "ff7ea72d9b41ac24",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "260323daf3515e38": {
+        "uuid": "260323daf3515e38",
+        "name": "Schematic1",
+        "board": "ff7ea72d9b41ac24",
+        "source": "",
+        "version": "1796922770557",
+        "updateTime": 1796922770557
+      }
+    },
+    "sheets": {
+      "1acc3e34919c76ac": {
+        "uuid": "1acc3e34919c76ac",
+        "title": "P1",
+        "schematic_uuid": "260323daf3515e38",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796921104716",
+        "updateTime": 1796921104716
+      },
+      "3fd91eed9399c7ef": {
+        "uuid": "3fd91eed9399c7ef",
+        "title": "P2",
+        "schematic_uuid": "260323daf3515e38",
+        "zIndex": 2,
+        "source": "",
+        "version": "1796921217539",
+        "updateTime": 1796921217539
+      },
+      "e3285a41334d1aba": {
+        "uuid": "e3285a41334d1aba",
+        "title": "P3 电源接口",
+        "schematic_uuid": "260323daf3515e38",
+        "zIndex": 3,
+        "source": "",
+        "version": "1796922770557",
+        "updateTime": 1796922770557
+      }
+    },
+    "pcbs": {
+      "2f1ee9648cb8b5a8": {
+        "uuid": "2f1ee9648cb8b5a8",
+        "title": "PCB1",
+        "board": "ff7ea72d9b41ac24",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797921675146",
+        "updateTime": 1797921675146
+      }
+    },
+    "panels": {
+      "d0f2c3c7ef07c839": {
+        "uuid": "d0f2c3c7ef07c839",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "00000000000000000000000000000000"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "1acc3e34919c76ac",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}
